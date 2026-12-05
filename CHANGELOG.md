@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. This project follows [Semantic Versioning](https://semver.org/). The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.3.1] - 2026-12-05
+
+### Changed
+- The README gives the app's real address, https://mckoss.com/qrcode-builder/.
+
 ## [1.3.0] - 2026-11-08
 
 ### Added
